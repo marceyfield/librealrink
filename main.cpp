@@ -25,20 +25,39 @@ void shift_right() {
     (void)shifted;
 }
 
+void char_frequency() {
+    std::string text = "banana";
+    int count = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == 'a') count += 1;
+    }
+    (void)count;
+}
+
+void alternate_sum() {
+    int acc = 0;
+    for (int i = 1; i <= 12; ++i) {
+        if (i % 2 == 0) acc += i; else acc -= i;
+    }
+    (void)acc;
+}
+
 extern "C" int vivid_signal();
-extern "C" void still_marble();
-extern "C" void bright_meadow();
-extern "C" void frost_kite();
-extern "C" void subtle_meadow();
+extern "C" void hidden_ripple();
+extern "C" void quiet_cove();
+extern "C" void verdant_summit();
+extern "C" void calm_prism();
 
 int main() {
     triangular_number();
     shift_left();
     count_down();
     shift_right();
-    still_marble();
-    bright_meadow();
-    frost_kite();
-    subtle_meadow();
+    char_frequency();
+    alternate_sum();
+    hidden_ripple();
+    quiet_cove();
+    verdant_summit();
+    calm_prism();
     return vivid_signal();
 }
