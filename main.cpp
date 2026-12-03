@@ -28,18 +28,36 @@ void count_down() {
     (void)acc;
 }
 
+void alternate_sum() {
+    int acc = 0;
+    for (int i = 1; i <= 12; ++i) {
+        if (i % 2 == 0) acc += i; else acc -= i;
+    }
+    (void)acc;
+}
+
+void shift_right() {
+    unsigned int n = 256u;
+    unsigned int shifted = n >> 3;
+    (void)shifted;
+}
+
 extern "C" int vivid_signal();
-extern "C" void placid_fjord();
-extern "C" void noble_hollow();
-extern "C" void hidden_willow();
+extern "C" void placid_signal();
+extern "C" void radiant_grove();
+extern "C" void lucid_ripple();
+extern "C" void sable_fjord();
 
 int main() {
     triangular_number();
     char_frequency();
     shift_left();
     count_down();
-    placid_fjord();
-    noble_hollow();
-    hidden_willow();
+    alternate_sum();
+    shift_right();
+    placid_signal();
+    radiant_grove();
+    lucid_ripple();
+    sable_fjord();
     return vivid_signal();
 }
